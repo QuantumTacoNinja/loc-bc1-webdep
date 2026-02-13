@@ -1,0 +1,18 @@
+version: '3'
+services:
+  instance1:
+    image: web-deps-lab
+    ports:
+      - "33001:3000"
+  instance2:
+    image: web-deps-lab
+    ports:
+      - "33002:3000"
+  instance3:
+    image: web-deps-lab
+    ports:
+      - "33003:3000"
+  instance4:
+    image: web-deps-lab
+    ports:
+      - "33004:3000"
